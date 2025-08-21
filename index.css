@@ -1,0 +1,531 @@
+@import url("https://fonts.googleapis.com");
+@import url("https://fonts.gstatic.com");
+@import url("https://fonts.googleapis.com/css2?family=Aubrey&family=Bebas+Neue&family=Hanuman:wght@100;300;400;700;900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+* {
+    box-sizing: border-box;
+}
+body {
+    background-color: black;
+    margin: 0;
+    font-family: "Roboto", sans-serif;
+}
+.main-body {
+    margin: 10px auto;
+    background-color: transparent;
+    height: 100vh;
+    width: 90%;
+}
+.top {
+    display: flex;
+    position: relative;
+    justify-content: space-between;
+}
+.title {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+.titles-pic {
+    width: 35px;
+    height: 45.5px;
+    background-repeat: no-repeat;
+    background-image: url("./main-pic.png");
+    background-size: cover;
+}
+.titles-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    font-family: "Aubrey", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 48px;
+    line-height: 100%;
+    letter-spacing: 0%;  
+    color: white;
+    cursor: pointer;
+}
+.items {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 30px;
+}
+.buttons {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+    color: white;
+    font-size: 24px;
+    letter-spacing: 5%;
+    cursor: pointer;
+}
+.search-sign {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 10px;
+    align-items: center;
+}
+.sign-up,.sign-in {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: white;
+    font-family: "Roboto", sans-serif;
+}
+.sign-in,.sign-up {
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+}
+.search-pic{
+    width: 20px;
+    height: 20px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-image: url("./search-pic.png");
+}
+.search-text {
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 100%;
+    letter-spacing: 5%;
+    color: #E5E5E5;
+    font-family: "Roboto", sans-serif;
+    margin-right: 100px;
+}
+.search-bar {
+    display: flex;
+    width: 200px;
+    height: 43px;
+    border: 1px solid transparent;
+    border-radius: 5px;
+    flex-direction: row;
+    align-items: center;
+    padding: 0 10px;
+    justify-content: center;
+    background-color: #302D2D;
+    gap: 10px;
+    transition: 0.3s;
+    border: 2px solid #302D2D;
+    cursor: text;
+}
+.search-bar:hover {
+    border: 2px solid rgb(176, 176, 176);
+    transition: 0.3s;
+    background-color: grey;
+}
+.sign-up {
+    width: 123px;
+    height: 43px;
+    background-color: #BD00FF;
+    border: 2px solid #BD00FF;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.sign-up:hover {
+    border: 2px solid rgb(176, 176, 176);
+    transition: 0.3s;
+    background-color: grey;
+}
+.sign-text {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+.sign-in {
+    width: 123px;
+    height: 43px;
+    border: 2px solid #BD00FF;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.sign-in:hover {
+    border: 2px solid rgb(176, 176, 176);
+    transition: 0.3s;
+    background-color: grey;
+}
+.highlight {
+    width: 90%;
+    height: 100%;
+    top: 100px;
+    left: 5%;
+    background-color: transparent;
+    margin-top: 20px;
+    position: relative;
+}
+.highlight-text {
+    font-weight: 400;
+    font-size: 36px;
+    line-height: 100%;
+    letter-spacing: 5%;
+    color: white; 
+    cursor: default;  
+}
+.highlight-box {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    height: 85%;
+    background-color: transparent;
+    gap: 10px;
+}
+.highlight-box1 {
+    display: flex;
+    left: 0;
+    top: 10px;
+    height: 90%;
+    width: 50%;
+    border: 2px solid transparent;
+    background-color: transparent;
+    border-radius: 20px;
+}
+.highlight-box2 {
+    display: flex;
+    background-color: transparent;
+    height: 90%;
+    width: 25%;
+    top: 10px;
+    border: 2px solid transparent;
+    border-radius: 20px;
+    flex-direction: column;
+    gap: 10px
+}
+.highlight-box3 {
+    display: flex;
+    background-color: transparent;
+    height: 90%;
+    width: 25%;
+    top: 10px;
+    border: 2px solid transparent;
+    border-radius: 20px;
+    flex-direction: column;
+    gap: 10px;
+}
+.highlight-text1 {
+    display: flex;
+    flex-direction: column-reverse;
+    text-align: center;
+    width: 100%;
+    height: 99%;
+    font-weight: 350;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 5%;
+    color: transparent;
+    transition: 0.5s;
+}
+.highlight-pic1 {
+    display: flex;
+    background-image: url("./attackon.png");
+    background-size: cover;
+    height: 100%;
+    width: 100%;
+    border-radius: 20px;
+    background-position: center;
+    transition: 0.5s;
+    border: 1px solid transparent;
+}
+.highlight-pic1:hover,.highlight-pic2:hover,.highlight-pic3:hover,.highlight-pic4:hover,.highlight-pic5:hover {
+    box-shadow: inset 0 -100px 50px rgba(0, 0, 0, 0.6);
+    transition: 0.5s;
+    border: 3px solid white;
+    cursor: pointer;
+}
+.highlight-text1:hover {
+    color: white;
+    transition: 0.5s;
+}
+.highlight-pic2 {
+    display: flex;
+    background-image: url("./Rectangle\ 10.png");
+    background-size: cover;
+    height: 55%;
+    width: 100%;
+    border-radius: 20px;
+    background-position: center;
+    transition: 0.5s;
+    border: 1px solid transparent;
+}
+.highlight-pic3 {
+    display: flex;
+    background-image: url("./Rectangle\ 11.png");
+    background-size: cover;
+    height: 45%;
+    width: 100%;
+    border-radius: 20px;
+    background-position: center;
+    transition: 0.5s;
+    border: 1px solid transparent;
+}
+.highlight-pic4 {
+    display: flex;
+    background-image: url("./Rectangle\ 12.png");
+    background-size: cover;
+    height: 40%;
+    width: 100%;
+    border-radius: 20px;
+    background-position: center;
+    transition: 0.5s;
+    border: 1px solid transparent;
+}
+.highlight-pic5 {
+    display: flex;
+    background-image: url("./Rectangle\ 13.png");
+    background-size: cover;
+    height: 60%;
+    width: 100%;
+    border-radius: 20px;
+    background-position: center;
+    transition: 0.5s;
+    border: 1px solid transparent;
+}
+.new {
+    width: 90%;
+    height: 170%;
+    top: 100px;
+    left: 5%;
+    background-color: transparent;
+    margin-top: 20px;
+    position: relative;
+    background-color: transparent;
+}
+.new-ep {
+    font-weight: 400;
+    font-size: 36px;
+    line-height: 100%;
+    letter-spacing: 5%;
+    color: white; 
+    cursor: default;
+    margin-bottom: 50px;
+}
+.new-ep-boxes {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    background-color: transparent;
+    gap: 10px;
+    background-color: transparent;
+}
+.new-ep-box1 {
+    display: flex;
+    left: 0;
+    top: 10px;
+    height: 100%;
+    margin-top: 10px;
+    width: 50%;
+    border: 2px solid transparent;
+    background-color: transparent;
+    flex-direction: column;
+    gap: 15px;
+    border-radius: 20px;
+    background-color: transparent;
+}
+.new-ep-box2 {
+    display: flex;
+    left: 0;
+    top: 10px;
+    height: 100%;
+    margin-top: 10px;
+    width: 50%;
+    border: 2px solid transparent;
+    background-color: transparent;
+    flex-direction: column;
+    gap: 15px;
+    border-radius: 20px;
+    background-color: transparent;
+}
+.ep-box1 {
+    display: flex;
+    height: 25%;
+    width: 100%;
+    background-color: transparent;
+    border-radius: 20px;
+    background-image: url("./Rectangle\ 19.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    transition: 0.5s;
+    border: 1px solid transparent;
+    flex-direction: column;
+    box-shadow: inset 0 -100px 50px rgba(0, 0, 0, 0.6);
+}
+.ep-box2 {
+    display: flex;
+    height: 25%;
+    width: 100%;
+    background-color: transparent;
+    border-radius: 20px;
+    background-image: url("./Rectangle\ 19\ \(1\).png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    transition: 0.5s;
+    border: 1px solid transparent;
+    flex-direction: column;
+    box-shadow: inset 0 -100px 50px rgba(0, 0, 0, 0.6);
+}
+.ep-box3 {
+    display: flex;
+    height: 25%;
+    width: 100%;
+    background-color: transparent;
+    border-radius: 20px;
+    background-image: url("./Rectangle\ 19\ \(2\).png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    transition: 0.5s;
+    border: 1px solid transparent;
+    flex-direction: column;
+    box-shadow: inset 0 -100px 50px rgba(0, 0, 0, 0.6);
+}
+.ep-box4 {
+    display: flex;
+    height: 25%;
+    width: 100%;
+    background-color: transparent;
+    border-radius: 20px;
+    background-image: url("./Rectangle\ 19\ \(3\).png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    transition: 0.5s;
+    border: 1px solid transparent;
+    flex-direction: column;
+    box-shadow: inset 0 -100px 50px rgba(0, 0, 0, 0.6);
+}
+.ep-box5 {
+    display: flex;
+    height: 25%;
+    width: 100%;
+    background-color: transparent;
+    border-radius: 20px;
+    background-image: url("./Rectangle\ 19\ \(4\).png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    transition: 0.5s;
+    border: 1px solid transparent;
+    flex-direction: column;
+    box-shadow: inset 0 -100px 50px rgba(0, 0, 0, 0.6);
+}
+.ep-box6 {
+    display: flex;
+    height: 25%;
+    width: 100%;
+    background-color: transparent;
+    border-radius: 20px;
+    background-image: url("./Rectangle\ 19\ \(5\).png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    transition: 0.5s;
+    border: 1px solid transparent;
+    flex-direction: column;
+    box-shadow: inset 0 -100px 50px rgba(0, 0, 0, 0.6);
+}
+.ep-box7 {
+    display: flex;
+    height: 25%;
+    width: 100%;
+    background-color: transparent;
+    border-radius: 20px;
+    background-image: url("./Rectangle\ 19\ \(6\).png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    transition: 0.5s;
+    border: 1px solid transparent;
+    flex-direction: column;
+    box-shadow: inset 0 -100px 50px rgba(0, 0, 0, 0.6);
+}
+.ep-box8 {
+    display: flex;
+    height: 25%;
+    width: 100%;
+    background-color: transparent;
+    border-radius: 20px;
+    background-image: url("./Rectangle\ 19\ \(7\).png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    transition: 0.5s;
+    border: 1px solid transparent;
+    flex-direction: column;
+    box-shadow: inset 0 -100px 50px rgba(0, 0, 0, 0.6);
+}
+.ep-box1:hover,.ep-box2:hover,.ep-box3:hover,.ep-box4:hover,.ep-box5:hover,.ep-box6:hover,.ep-box7:hover,.ep-box8:hover {
+    transition: 0.5s;
+    border: 3px solid white;
+    cursor: pointer;
+}
+.hd-type {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    margin-top: 30px;
+    margin-left: 15px;
+    margin-right: 15px;
+    height: 100%;
+    width: 100%;
+}
+.hd {
+    display: flex;
+    height: 40px;
+    width: 80px;
+    background-color: #BD00FF;
+    border-radius: 5px;
+    color: white;
+}
+.hd1 {
+    display: flex;
+    height: 40px;
+    width: 150px;
+    background-color: #BD00FF;
+    border-radius: 5px;
+    margin-right: 30px;
+    color: white;
+}
+.hd-text,.hd1-text {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    justify-content: center;
+    flex-direction: column;
+    font-family: "Roboto", sans-serif;
+    font-size: 24px;
+    letter-spacing: 10%;
+}
+.anime-title {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 30%;
+    margin-left: 20px;
+    color: transparent
+}
+.upper {
+    font-size: 20px;
+    letter-spacing: 10%;
+    color:azure;
+}
+.lower {
+    font-size: 18px;
+    letter-spacing: 10%;
+    color: #C4C4C4;
+}
